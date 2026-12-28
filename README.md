@@ -178,11 +178,11 @@ SQL execution has not been repeated for this portfolio edition.
 
 ## Source, attribution and licence
 
-Built using Microsoft's WideWorldImporters sample database, which is not included in this repository. The original comments acknowledge the date table and its loading procedure were adapted from course material, “Skapa och fyll DimDate.sql”. That attribution has been retained.
+**Source:** Microsoft's WideWorldImporters sample database (not included in this repository).  
+**Author:** [Patrick Kepczynski](https://github.com/patrickKepczynski) | Educational project, 2025.  
+**License:** [MIT](LICENSE).
 
-Patrick Kepczynski's original code and documentation in this repository are released under the [MIT License](LICENSE). The `DimDate` table definition and the `usp_FillDimDate` procedure in [01_create_warehouse.sql](sql/01_create_warehouse.sql) were adapted from course material, as documented in the script's Swedish comments. They are **not** covered by the MIT License, and permission to redistribute that material has not been established. The repository is kept private until this question is resolved.
-
-**Author:** [Patrick Kepczynski](https://github.com/patrickKepczynski) | Educational project, 2025.
+The `DimDate` table definition and the `usp_FillDimDate` procedure in [01_create_warehouse.sql](sql/01_create_warehouse.sql) were adapted from course material, “Skapa och fyll DimDate.sql”, as documented in the original Swedish comments. That attribution is retained, and the MIT License applies to the author's original work.
 
 ---
 
@@ -215,4 +215,8 @@ Se [Reproducing the project](#reproducing-the-project) för körordning och kän
 
 ### Licens och källa
 
-Projektet bygger på Microsofts exempeldatabas WideWorldImporters, som inte ingår i detta repo. Patrick Kepczynskis egen kod och dokumentation släpps under [MIT-licensen](LICENSE). Tabellstrukturen för `DimDate` och proceduren `usp_FillDimDate` i [01_create_warehouse.sql](sql/01_create_warehouse.sql) är enligt de ursprungliga svenska kommentarerna hämtade från kursmaterial. De omfattas inte av MIT-licensen och rätten att distribuera materialet vidare är inte klarlagd. Repot hålls privat tills frågan är utredd.
+**Källa:** Microsofts exempeldatabas WideWorldImporters (ingår inte i detta repo).  
+**Författare:** [Patrick Kepczynski](https://github.com/patrickKepczynski) | Utbildningsprojekt, 2025.  
+**Licens:** [MIT](LICENSE).
+
+Tabellstrukturen för `DimDate` och proceduren `usp_FillDimDate` i [01_create_warehouse.sql](sql/01_create_warehouse.sql) är enligt de ursprungliga svenska kommentarerna hämtade från kursmaterial, ”Skapa och fyll DimDate.sql”. Attributionen är bevarad, och MIT-licensen gäller författarens eget ursprungliga arbete.
