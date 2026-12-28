@@ -1,0 +1,4 @@
+# Normalize text files and classify SQL Server scripts for GitHub Linguist.
+* text=auto
+*.sql linguist-language=TSQL linguist-detectable=true
+*.png binary

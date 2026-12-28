@@ -1,0 +1,11 @@
+# Local development settings, database files and backups
+.vs/
+.vscode/
+*.user
+*.suo
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.local.*
+.env
